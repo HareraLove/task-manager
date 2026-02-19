@@ -1,0 +1,80 @@
+html body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #1e7fe8;
+}
+
+.container {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 100vh;
+}
+
+.form-ui {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(40, 16, 16, 0.1);
+    width: 80%;
+    max-width: 300px;
+    padding: 30px 20px;
+}
+
+.form-ui h1 {
+    text-align: center;
+    margin: 0 0 10px;
+}
+
+.form-ui .subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.form-ui form label {
+    display: block;
+    margin: 10px 0 5px;
+    color: #333;
+}
+
+.form-ui form input {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid#ccc;
+    border-radius: 5px;
+}
+
+.form-ui button {
+    width: 97%;
+    padding: 12px;
+    margin-top: 10px;
+    background-color: #1565C0;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.form-ui .link {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.form-ui .link a {
+    font-size: 14px;
+    color: #1565C0;
+    text-decoration: none;
+}
+
+.form-ui .link a:hover {
+    text-decoration: underline;
+    color: chartreuse;
+}
